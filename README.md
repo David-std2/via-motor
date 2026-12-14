@@ -1,5 +1,3 @@
-<div align="center">
-
 # Vía Motor
 
 **Catálogo vehicular y simulación de financiamiento**
@@ -7,8 +5,6 @@
 Trabajo final de Finanzas e Ingeniería Económica (SI642), UPC.
 
 [Funcionalidades](#funcionalidades) | [Motor financiero](#motor-financiero) | [Instalación](#instalación) | [Documentación](#documentación)
-
-</div>
 
 [![Página principal de Vía Motor](docs/screenshots/inicio.png)](docs/screenshots/inicio.png)
 
