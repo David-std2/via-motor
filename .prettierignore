@@ -1,0 +1,6 @@
+node_modules/
+data/
+assets/sources.json
+tests/financial/comparison-results.json
+docs/screenshots/
+package-lock.json

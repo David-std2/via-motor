@@ -1,0 +1,1048 @@
+{
+  "reference": "K3VB0/motor-credito-vehicular@d0246cb76740cc4c8a81d949bcd0359b8c5004f3",
+  "tolerance": {
+    "absolute": 0.000001,
+    "relative": 1e-9
+  },
+  "cases": [
+    {
+      "case": 1,
+      "periods": 37,
+      "checks": 679,
+      "maxMoneyDifference": 8.449205779470503e-10,
+      "maxRateDifference": 2.8310687127941492e-14,
+      "demo": {
+        "input": {
+          "currency": "PEN",
+          "price": 16000,
+          "down": 20,
+          "term": 36,
+          "kind": "TNA",
+          "rate": 15,
+          "capitalization": 360,
+          "balloon": 40,
+          "graceTotal": 3,
+          "gracePartial": 3,
+          "initialCosts": 175,
+          "life": 0.049,
+          "risk": 0.3,
+          "gps": 20,
+          "postage": 3.5,
+          "admin": 3.5,
+          "cok": 50
+        },
+        "original": {
+          "monthly": 410.1584338780136,
+          "tcea": 0.2078563626648242,
+          "van": 4436.183165604618,
+          "total": 19302.0791039299
+        },
+        "new": {
+          "monthly": 410.15843387798964,
+          "tcea": 0.2078563626647959,
+          "van": 4436.18316560506,
+          "total": 19302.079103929067
+        }
+      }
+    },
+    {
+      "case": 2,
+      "periods": 25,
+      "checks": 463,
+      "maxMoneyDifference": 5.816218617837876e-10,
+      "maxRateDifference": 4.568567746332519e-14,
+      "demo": {
+        "input": {
+          "currency": "PEN",
+          "price": 16000,
+          "down": 20,
+          "term": 24,
+          "kind": "TNA",
+          "rate": 15,
+          "capitalization": 360,
+          "balloon": 50,
+          "graceTotal": 2,
+          "gracePartial": 2,
+          "initialCosts": 175,
+          "life": 0.049,
+          "risk": 0.3,
+          "gps": 20,
+          "postage": 3.5,
+          "admin": 3.5,
+          "cok": 50
+        },
+        "original": {
+          "monthly": 452.3645854777319,
+          "tcea": 0.20684676648380207,
+          "van": 3583.481733890948,
+          "total": 17402.08131156003
+        },
+        "new": {
+          "monthly": 452.3645854777067,
+          "tcea": 0.20684676648375638,
+          "van": 3583.48173389132,
+          "total": 17402.08131155945
+        }
+      }
+    },
+    {
+      "case": 3,
+      "periods": 49,
+      "checks": 895,
+      "maxMoneyDifference": 7.275957614183426e-11,
+      "maxRateDifference": 3.7664316110408436e-14,
+      "demo": {
+        "input": {
+          "currency": "USD",
+          "price": 25000,
+          "down": 25,
+          "term": 48,
+          "kind": "TEA",
+          "rate": 12.5,
+          "capitalization": 360,
+          "balloon": 35,
+          "graceTotal": 0,
+          "gracePartial": 0,
+          "initialCosts": 300,
+          "life": 0.049,
+          "risk": 0.3,
+          "gps": 15,
+          "postage": 3,
+          "admin": 3,
+          "cok": 20
+        },
+        "original": {
+          "monthly": 392.6846458810799,
+          "tcea": 0.15658021472027372,
+          "van": 1600.8720792994873,
+          "total": 27626.11300229193
+        },
+        "new": {
+          "monthly": 392.6846458810834,
+          "tcea": 0.15658021472023606,
+          "van": 1600.8720792994554,
+          "total": 27626.113002292004
+        }
+      }
+    },
+    {
+      "case": 4,
+      "periods": 60,
+      "checks": 1093,
+      "maxMoneyDifference": 1.4551915228366852e-10,
+      "maxRateDifference": 5.639932965095795e-14,
+      "demo": {
+        "input": {
+          "currency": "PEN",
+          "price": 45000,
+          "down": 15,
+          "term": 60,
+          "kind": "TNA",
+          "rate": 14,
+          "capitalization": 12,
+          "balloon": 0,
+          "graceTotal": 0,
+          "gracePartial": 2,
+          "initialCosts": 250,
+          "life": 0.049,
+          "risk": 0.3,
+          "gps": 20,
+          "postage": 3.5,
+          "admin": 3.5,
+          "cok": 25
+        },
+        "original": {
+          "monthly": 967.198815285767,
+          "tcea": 0.17723431132748813,
+          "van": 4751.20039522607,
+          "total": 57110.094619908195
+        },
+        "new": {
+          "monthly": 967.1988152857709,
+          "tcea": 0.17723431132743173,
+          "van": 4751.200395226042,
+          "total": 57110.09461990812
+        }
+      }
+    },
+    {
+      "case": 5,
+      "periods": 1,
+      "checks": 31,
+      "maxMoneyDifference": 0,
+      "maxRateDifference": 3.0704605524789486e-15
+    },
+    {
+      "case": 6,
+      "periods": 13,
+      "checks": 247,
+      "maxMoneyDifference": 3.637978807091713e-12,
+      "maxRateDifference": 3.566591466608315e-15
+    },
+    {
+      "case": 7,
+      "periods": 120,
+      "checks": 2173,
+      "maxMoneyDifference": 3.2923708204180002e-9,
+      "maxRateDifference": 6.424721865627703e-14
+    },
+    {
+      "case": 8,
+      "periods": 13,
+      "checks": 247,
+      "maxMoneyDifference": 3.474269760772586e-10,
+      "maxRateDifference": 2.7283730830163222e-14
+    },
+    {
+      "case": 9,
+      "periods": 12,
+      "checks": 229,
+      "maxMoneyDifference": 7.275957614183426e-12,
+      "maxRateDifference": 3.47499806707674e-14
+    },
+    {
+      "case": 10,
+      "periods": 3,
+      "checks": 67,
+      "maxMoneyDifference": 2.3646862246096134e-10,
+      "maxRateDifference": 3.066991105526995e-14
+    },
+    {
+      "case": 11,
+      "periods": 91,
+      "checks": 1651,
+      "maxMoneyDifference": 6.984919309616089e-10,
+      "maxRateDifference": 4.296563105299356e-14
+    },
+    {
+      "case": 12,
+      "periods": 61,
+      "checks": 1111,
+      "maxMoneyDifference": 1.410080585628748e-8,
+      "maxRateDifference": 8.782558014175379e-14
+    },
+    {
+      "case": 13,
+      "periods": 117,
+      "checks": 2119,
+      "maxMoneyDifference": 3.2014213502407074e-10,
+      "maxRateDifference": 5.873079800267078e-14
+    },
+    {
+      "case": 14,
+      "periods": 93,
+      "checks": 1687,
+      "maxMoneyDifference": 4.729372449219227e-9,
+      "maxRateDifference": 2.225997164373439e-14
+    },
+    {
+      "case": 15,
+      "periods": 64,
+      "checks": 1165,
+      "maxMoneyDifference": 3.92901711165905e-10,
+      "maxRateDifference": 1.3905543383430086e-14
+    },
+    {
+      "case": 16,
+      "periods": 16,
+      "checks": 301,
+      "maxMoneyDifference": 2.1827872842550278e-10,
+      "maxRateDifference": 1.2212453270876722e-14
+    },
+    {
+      "case": 17,
+      "periods": 65,
+      "checks": 1183,
+      "maxMoneyDifference": 5.529727786779404e-10,
+      "maxRateDifference": 7.482903185973555e-14
+    },
+    {
+      "case": 18,
+      "periods": 107,
+      "checks": 1939,
+      "maxMoneyDifference": 2.051820047199726e-8,
+      "maxRateDifference": 9.037215420448774e-14
+    },
+    {
+      "case": 19,
+      "periods": 88,
+      "checks": 1597,
+      "maxMoneyDifference": 2.764863893389702e-10,
+      "maxRateDifference": 5.6565863104651726e-14
+    },
+    {
+      "case": 20,
+      "periods": 2,
+      "checks": 49,
+      "maxMoneyDifference": 1.2801137927453965e-10,
+      "maxRateDifference": 3.114175584073564e-14
+    },
+    {
+      "case": 21,
+      "periods": 24,
+      "checks": 445,
+      "maxMoneyDifference": 1.7462298274040222e-10,
+      "maxRateDifference": 5.0182080713057076e-14
+    },
+    {
+      "case": 22,
+      "periods": 43,
+      "checks": 787,
+      "maxMoneyDifference": 6.59383658785373e-11,
+      "maxRateDifference": 6.861178292183467e-14
+    },
+    {
+      "case": 23,
+      "periods": 70,
+      "checks": 1273,
+      "maxMoneyDifference": 4.511093720793724e-10,
+      "maxRateDifference": 6.367129046225273e-14
+    },
+    {
+      "case": 24,
+      "periods": 13,
+      "checks": 247,
+      "maxMoneyDifference": 1.367880031466484e-9,
+      "maxRateDifference": 1.3739009929736312e-14
+    },
+    {
+      "case": 25,
+      "periods": 3,
+      "checks": 67,
+      "maxMoneyDifference": 5.1386450650170445e-11,
+      "maxRateDifference": 2.0539125955565396e-15
+    },
+    {
+      "case": 26,
+      "periods": 33,
+      "checks": 607,
+      "maxMoneyDifference": 5.238689482212067e-9,
+      "maxRateDifference": 4.1744385725905886e-14
+    },
+    {
+      "case": 27,
+      "periods": 13,
+      "checks": 247,
+      "maxMoneyDifference": 1.382431946694851e-10,
+      "maxRateDifference": 3.7192471324942744e-15
+    },
+    {
+      "case": 28,
+      "periods": 104,
+      "checks": 1885,
+      "maxMoneyDifference": 1.6007106751203537e-10,
+      "maxRateDifference": 2.4369395390522186e-14
+    },
+    {
+      "case": 29,
+      "periods": 48,
+      "checks": 877,
+      "maxMoneyDifference": 2.9831426218152046e-10,
+      "maxRateDifference": 5.1736392947532295e-14
+    },
+    {
+      "case": 30,
+      "periods": 7,
+      "checks": 139,
+      "maxMoneyDifference": 7.712515071034431e-10,
+      "maxRateDifference": 7.416289804496046e-14
+    },
+    {
+      "case": 31,
+      "periods": 23,
+      "checks": 427,
+      "maxMoneyDifference": 1.0732037480920553e-10,
+      "maxRateDifference": 7.382983113757291e-14
+    },
+    {
+      "case": 32,
+      "periods": 89,
+      "checks": 1615,
+      "maxMoneyDifference": 6.584741640836e-10,
+      "maxRateDifference": 3.277933480205775e-14
+    },
+    {
+      "case": 33,
+      "periods": 98,
+      "checks": 1777,
+      "maxMoneyDifference": 8.731149137020111e-11,
+      "maxRateDifference": 3.042011087472929e-14
+    },
+    {
+      "case": 34,
+      "periods": 35,
+      "checks": 643,
+      "maxMoneyDifference": 2.3283064365386963e-10,
+      "maxRateDifference": 2.90878432451791e-14
+    },
+    {
+      "case": 35,
+      "periods": 26,
+      "checks": 481,
+      "maxMoneyDifference": 7.548806024715304e-11,
+      "maxRateDifference": 4.601874437071274e-14
+    },
+    {
+      "case": 36,
+      "periods": 12,
+      "checks": 229,
+      "maxMoneyDifference": 6.366462912410498e-10,
+      "maxRateDifference": 3.314015728506092e-14
+    },
+    {
+      "case": 37,
+      "periods": 28,
+      "checks": 517,
+      "maxMoneyDifference": 1.2369127944111824e-10,
+      "maxRateDifference": 5.384581669432009e-14
+    },
+    {
+      "case": 38,
+      "periods": 100,
+      "checks": 1813,
+      "maxMoneyDifference": 3.166496753692627e-8,
+      "maxRateDifference": 5.384581669432009e-14
+    },
+    {
+      "case": 39,
+      "periods": 104,
+      "checks": 1885,
+      "maxMoneyDifference": 3.4924596548080444e-10,
+      "maxRateDifference": 5.906386491005833e-14
+    },
+    {
+      "case": 40,
+      "periods": 83,
+      "checks": 1507,
+      "maxMoneyDifference": 2.8558133635669947e-9,
+      "maxRateDifference": 1.5355772209346696e-14
+    },
+    {
+      "case": 41,
+      "periods": 96,
+      "checks": 1741,
+      "maxMoneyDifference": 3.1377567211166024e-11,
+      "maxRateDifference": 6.405986852087153e-14
+    },
+    {
+      "case": 42,
+      "periods": 24,
+      "checks": 445,
+      "maxMoneyDifference": 4.106368578504771e-10,
+      "maxRateDifference": 4.5075054799781356e-14
+    },
+    {
+      "case": 43,
+      "periods": 87,
+      "checks": 1579,
+      "maxMoneyDifference": 6.984919309616089e-10,
+      "maxRateDifference": 7.488454301096681e-14
+    },
+    {
+      "case": 44,
+      "periods": 88,
+      "checks": 1597,
+      "maxMoneyDifference": 9.073119144886732e-9,
+      "maxRateDifference": 7.749356711883593e-14
+    },
+    {
+      "case": 45,
+      "periods": 4,
+      "checks": 85,
+      "maxMoneyDifference": 1.0186340659856796e-10,
+      "maxRateDifference": 1.3322676295501878e-15
+    },
+    {
+      "case": 46,
+      "periods": 86,
+      "checks": 1561,
+      "maxMoneyDifference": 1.0477378964424133e-9,
+      "maxRateDifference": 3.8191672047105385e-14
+    },
+    {
+      "case": 47,
+      "periods": 26,
+      "checks": 481,
+      "maxMoneyDifference": 1.1641532182693481e-10,
+      "maxRateDifference": 2.148281552649678e-14
+    },
+    {
+      "case": 48,
+      "periods": 36,
+      "checks": 661,
+      "maxMoneyDifference": 5.529727786779404e-10,
+      "maxRateDifference": 1.4654943925052066e-14
+    },
+    {
+      "case": 49,
+      "periods": 68,
+      "checks": 1237,
+      "maxMoneyDifference": 3.637978807091713e-11,
+      "maxRateDifference": 1.4988010832439613e-14
+    },
+    {
+      "case": 50,
+      "periods": 120,
+      "checks": 2173,
+      "maxMoneyDifference": 8.076312951743603e-10,
+      "maxRateDifference": 3.630429290524262e-14
+    },
+    {
+      "case": 51,
+      "periods": 34,
+      "checks": 625,
+      "maxMoneyDifference": 2.1827872842550278e-10,
+      "maxRateDifference": 6.511458039426543e-14
+    },
+    {
+      "case": 52,
+      "periods": 33,
+      "checks": 607,
+      "maxMoneyDifference": 1.1641532182693481e-10,
+      "maxRateDifference": 4.929390229335695e-14
+    },
+    {
+      "case": 53,
+      "periods": 5,
+      "checks": 103,
+      "maxMoneyDifference": 6.184563972055912e-11,
+      "maxRateDifference": 5.084821452783217e-14
+    },
+    {
+      "case": 54,
+      "periods": 102,
+      "checks": 1849,
+      "maxMoneyDifference": 9.10949893295765e-9,
+      "maxRateDifference": 4.463096558993129e-14
+    },
+    {
+      "case": 55,
+      "periods": 92,
+      "checks": 1669,
+      "maxMoneyDifference": 3.2378011383116245e-10,
+      "maxRateDifference": 2.0816681711721685e-14
+    },
+    {
+      "case": 56,
+      "periods": 104,
+      "checks": 1885,
+      "maxMoneyDifference": 4.292814992368221e-9,
+      "maxRateDifference": 5.345723863570129e-14
+    },
+    {
+      "case": 57,
+      "periods": 103,
+      "checks": 1867,
+      "maxMoneyDifference": 3.2014213502407074e-10,
+      "maxRateDifference": 2.6423307986078726e-14
+    },
+    {
+      "case": 58,
+      "periods": 79,
+      "checks": 1435,
+      "maxMoneyDifference": 4.5838532969355583e-10,
+      "maxRateDifference": 4.013456234019941e-14
+    },
+    {
+      "case": 59,
+      "periods": 103,
+      "checks": 1867,
+      "maxMoneyDifference": 1.7462298274040222e-10,
+      "maxRateDifference": 3.8968828164342995e-14
+    },
+    {
+      "case": 60,
+      "periods": 20,
+      "checks": 373,
+      "maxMoneyDifference": 3.2741809263825417e-11,
+      "maxRateDifference": 1.6653345369377348e-15
+    },
+    {
+      "case": 61,
+      "periods": 73,
+      "checks": 1327,
+      "maxMoneyDifference": 2.4010660126805305e-10,
+      "maxRateDifference": 1.484923295436147e-14
+    },
+    {
+      "case": 62,
+      "periods": 53,
+      "checks": 967,
+      "maxMoneyDifference": 2.066371962428093e-9,
+      "maxRateDifference": 4.785061236134425e-14
+    },
+    {
+      "case": 63,
+      "periods": 76,
+      "checks": 1381,
+      "maxMoneyDifference": 1.8917489796876907e-10,
+      "maxRateDifference": 6.725175971666886e-14
+    },
+    {
+      "case": 64,
+      "periods": 62,
+      "checks": 1129,
+      "maxMoneyDifference": 1.5279510989785194e-10,
+      "maxRateDifference": 2.3314683517128287e-15
+    },
+    {
+      "case": 65,
+      "periods": 12,
+      "checks": 229,
+      "maxMoneyDifference": 1.0913936421275139e-10,
+      "maxRateDifference": 1.9984014443252818e-14
+    },
+    {
+      "case": 66,
+      "periods": 49,
+      "checks": 895,
+      "maxMoneyDifference": 1.241460267920047e-9,
+      "maxRateDifference": 3.970435091815716e-14
+    },
+    {
+      "case": 67,
+      "periods": 30,
+      "checks": 553,
+      "maxMoneyDifference": 1.3096723705530167e-10,
+      "maxRateDifference": 3.674838211509268e-14
+    },
+    {
+      "case": 68,
+      "periods": 61,
+      "checks": 1111,
+      "maxMoneyDifference": 5.558831617236137e-9,
+      "maxRateDifference": 1.970645868709653e-14
+    },
+    {
+      "case": 69,
+      "periods": 79,
+      "checks": 1435,
+      "maxMoneyDifference": 3.4924596548080444e-10,
+      "maxRateDifference": 3.1488700535931e-14
+    },
+    {
+      "case": 70,
+      "periods": 104,
+      "checks": 1885,
+      "maxMoneyDifference": 1.0913936421275139e-10,
+      "maxRateDifference": 3.019806626980426e-14
+    },
+    {
+      "case": 71,
+      "periods": 3,
+      "checks": 67,
+      "maxMoneyDifference": 1.1641532182693481e-10,
+      "maxRateDifference": 6.816769371198461e-14
+    },
+    {
+      "case": 72,
+      "periods": 82,
+      "checks": 1489,
+      "maxMoneyDifference": 2.837623469531536e-9,
+      "maxRateDifference": 3.2085445411667024e-14
+    },
+    {
+      "case": 73,
+      "periods": 59,
+      "checks": 1075,
+      "maxMoneyDifference": 6.693881005048752e-10,
+      "maxRateDifference": 3.708144902248023e-14
+    },
+    {
+      "case": 74,
+      "periods": 46,
+      "checks": 841,
+      "maxMoneyDifference": 4.16184775531292e-9,
+      "maxRateDifference": 1.1157741397482823e-14
+    },
+    {
+      "case": 75,
+      "periods": 33,
+      "checks": 607,
+      "maxMoneyDifference": 2.801243681460619e-10,
+      "maxRateDifference": 1.709743457922741e-14
+    },
+    {
+      "case": 76,
+      "periods": 55,
+      "checks": 1003,
+      "maxMoneyDifference": 1.5279510989785194e-10,
+      "maxRateDifference": 4.907185768843192e-14
+    },
+    {
+      "case": 77,
+      "periods": 97,
+      "checks": 1759,
+      "maxMoneyDifference": 3.637978807091713e-10,
+      "maxRateDifference": 3.3306690738754696e-14
+    },
+    {
+      "case": 78,
+      "periods": 119,
+      "checks": 2155,
+      "maxMoneyDifference": 6.693881005048752e-9,
+      "maxRateDifference": 5.917488721252084e-14
+    },
+    {
+      "case": 79,
+      "periods": 118,
+      "checks": 2137,
+      "maxMoneyDifference": 9.022187441587448e-10,
+      "maxRateDifference": 2.8310687127941492e-14
+    },
+    {
+      "case": 80,
+      "periods": 44,
+      "checks": 805,
+      "maxMoneyDifference": 2.6702764444053173e-9,
+      "maxRateDifference": 3.780309398848658e-14
+    },
+    {
+      "case": 81,
+      "periods": 107,
+      "checks": 1939,
+      "maxMoneyDifference": 1.1436895874794573e-10,
+      "maxRateDifference": 6.672440377997191e-14
+    },
+    {
+      "case": 82,
+      "periods": 24,
+      "checks": 445,
+      "maxMoneyDifference": 1.5552359400317073e-10,
+      "maxRateDifference": 2.3522850334245504e-14
+    },
+    {
+      "case": 83,
+      "periods": 60,
+      "checks": 1093,
+      "maxMoneyDifference": 1.0186340659856796e-10,
+      "maxRateDifference": 4.6074255521944e-15
+    },
+    {
+      "case": 84,
+      "periods": 118,
+      "checks": 2137,
+      "maxMoneyDifference": 9.89530235528946e-10,
+      "maxRateDifference": 6.439293542825908e-14
+    },
+    {
+      "case": 85,
+      "periods": 91,
+      "checks": 1651,
+      "maxMoneyDifference": 1.2732925824820995e-9,
+      "maxRateDifference": 3.327893516313907e-14
+    },
+    {
+      "case": 86,
+      "periods": 25,
+      "checks": 463,
+      "maxMoneyDifference": 5.24596543982625e-9,
+      "maxRateDifference": 7.87148124459236e-14
+    },
+    {
+      "case": 87,
+      "periods": 44,
+      "checks": 805,
+      "maxMoneyDifference": 1.7280399333685637e-10,
+      "maxRateDifference": 4.873879078104437e-14
+    },
+    {
+      "case": 88,
+      "periods": 90,
+      "checks": 1633,
+      "maxMoneyDifference": 1.1932570487260818e-9,
+      "maxRateDifference": 2.375877272697835e-14
+    },
+    {
+      "case": 89,
+      "periods": 68,
+      "checks": 1237,
+      "maxMoneyDifference": 3.2014213502407074e-10,
+      "maxRateDifference": 2.1260770921571748e-14
+    },
+    {
+      "case": 90,
+      "periods": 3,
+      "checks": 67,
+      "maxMoneyDifference": 2.764863893389702e-10,
+      "maxRateDifference": 1.0519363158323358e-14
+    },
+    {
+      "case": 91,
+      "periods": 23,
+      "checks": 427,
+      "maxMoneyDifference": 1.2369127944111824e-10,
+      "maxRateDifference": 9.325873406851315e-15
+    },
+    {
+      "case": 92,
+      "periods": 41,
+      "checks": 751,
+      "maxMoneyDifference": 5.820766091346741e-10,
+      "maxRateDifference": 5.277722703311838e-14
+    },
+    {
+      "case": 93,
+      "periods": 106,
+      "checks": 1921,
+      "maxMoneyDifference": 1.2223608791828156e-9,
+      "maxRateDifference": 6.150635556423367e-14
+    },
+    {
+      "case": 94,
+      "periods": 71,
+      "checks": 1291,
+      "maxMoneyDifference": 3.5652192309498787e-10,
+      "maxRateDifference": 3.851086116668512e-14
+    },
+    {
+      "case": 95,
+      "periods": 65,
+      "checks": 1183,
+      "maxMoneyDifference": 3.055902197957039e-10,
+      "maxRateDifference": 4.596323321948148e-14
+    },
+    {
+      "case": 96,
+      "periods": 59,
+      "checks": 1075,
+      "maxMoneyDifference": 4.729372449219227e-11,
+      "maxRateDifference": 1.9095836023552692e-14
+    },
+    {
+      "case": 97,
+      "periods": 82,
+      "checks": 1489,
+      "maxMoneyDifference": 4.3655745685100555e-10,
+      "maxRateDifference": 5.706546346573305e-14
+    },
+    {
+      "case": 98,
+      "periods": 6,
+      "checks": 121,
+      "maxMoneyDifference": 3.8744474295526743e-10,
+      "maxRateDifference": 1.1324274851176597e-14
+    },
+    {
+      "case": 99,
+      "periods": 58,
+      "checks": 1057,
+      "maxMoneyDifference": 9.322320693172514e-11,
+      "maxRateDifference": 2.9976021664879227e-14
+    },
+    {
+      "case": 100,
+      "periods": 35,
+      "checks": 643,
+      "maxMoneyDifference": 9.822542779147625e-11,
+      "maxRateDifference": 4.574118861455645e-14
+    },
+    {
+      "case": 101,
+      "periods": 89,
+      "checks": 1615,
+      "maxMoneyDifference": 9.604264050722122e-10,
+      "maxRateDifference": 5.440092820663267e-14
+    },
+    {
+      "case": 102,
+      "periods": 10,
+      "checks": 193,
+      "maxMoneyDifference": 1.5570549294352531e-9,
+      "maxRateDifference": 7.499556531342932e-14
+    },
+    {
+      "case": 103,
+      "periods": 28,
+      "checks": 517,
+      "maxMoneyDifference": 9.094947017729282e-12,
+      "maxRateDifference": 1.0408340855860843e-16
+    },
+    {
+      "case": 104,
+      "periods": 60,
+      "checks": 1093,
+      "maxMoneyDifference": 7.530616130679846e-9,
+      "maxRateDifference": 1.0974554598419672e-13
+    },
+    {
+      "case": 105,
+      "periods": 12,
+      "checks": 229,
+      "maxMoneyDifference": 5.4569682106375694e-11,
+      "maxRateDifference": 6.500355809180292e-14
+    },
+    {
+      "case": 106,
+      "periods": 92,
+      "checks": 1669,
+      "maxMoneyDifference": 4.893081495538354e-10,
+      "maxRateDifference": 7.072120666862247e-14
+    },
+    {
+      "case": 107,
+      "periods": 26,
+      "checks": 481,
+      "maxMoneyDifference": 5.638867150992155e-11,
+      "maxRateDifference": 7.421840919619171e-14
+    },
+    {
+      "case": 108,
+      "periods": 99,
+      "checks": 1795,
+      "maxMoneyDifference": 1.7695128917694092e-8,
+      "maxRateDifference": 3.592265374052772e-14
+    },
+    {
+      "case": 109,
+      "periods": 83,
+      "checks": 1507,
+      "maxMoneyDifference": 5.529727786779404e-10,
+      "maxRateDifference": 3.1807889655510735e-14
+    },
+    {
+      "case": 110,
+      "periods": 98,
+      "checks": 1777,
+      "maxMoneyDifference": 3.4691765904426575e-8,
+      "maxRateDifference": 5.828670879282072e-14
+    },
+    {
+      "case": 111,
+      "periods": 23,
+      "checks": 427,
+      "maxMoneyDifference": 8.731149137020111e-11,
+      "maxRateDifference": 8.79296635503124e-14
+    },
+    {
+      "case": 112,
+      "periods": 15,
+      "checks": 283,
+      "maxMoneyDifference": 1.153239281848073e-9,
+      "maxRateDifference": 2.1649348980190553e-15
+    },
+    {
+      "case": 113,
+      "periods": 29,
+      "checks": 535,
+      "maxMoneyDifference": 2.3283064365386963e-10,
+      "maxRateDifference": 4.4075854077618715e-14
+    },
+    {
+      "case": 114,
+      "periods": 5,
+      "checks": 103,
+      "maxMoneyDifference": 1.0622898116707802e-9,
+      "maxRateDifference": 3.247402347028583e-14
+    },
+    {
+      "case": 115,
+      "periods": 86,
+      "checks": 1561,
+      "maxMoneyDifference": 1.4551915228366852e-10,
+      "maxRateDifference": 5.084821452783217e-14
+    },
+    {
+      "case": 116,
+      "periods": 32,
+      "checks": 589,
+      "maxMoneyDifference": 3.1868694350123405e-9,
+      "maxRateDifference": 7.099876242477876e-14
+    },
+    {
+      "case": 117,
+      "periods": 55,
+      "checks": 1003,
+      "maxMoneyDifference": 5.238689482212067e-10,
+      "maxRateDifference": 2.2537527399890678e-14
+    },
+    {
+      "case": 118,
+      "periods": 42,
+      "checks": 769,
+      "maxMoneyDifference": 1.6007106751203537e-10,
+      "maxRateDifference": 6.661338147750939e-15
+    },
+    {
+      "case": 119,
+      "periods": 66,
+      "checks": 1201,
+      "maxMoneyDifference": 6.111804395914078e-10,
+      "maxRateDifference": 4.518607710224387e-14
+    },
+    {
+      "case": 120,
+      "periods": 103,
+      "checks": 1867,
+      "maxMoneyDifference": 1.1030351743102074e-8,
+      "maxRateDifference": 5.0737192225369654e-14
+    },
+    {
+      "case": 121,
+      "periods": 83,
+      "checks": 1507,
+      "maxMoneyDifference": 8.731149137020111e-10,
+      "maxRateDifference": 1.9761969838327786e-14
+    },
+    {
+      "case": 122,
+      "periods": 105,
+      "checks": 1903,
+      "maxMoneyDifference": 4.838511813431978e-9,
+      "maxRateDifference": 2.7644553313166398e-14
+    },
+    {
+      "case": 123,
+      "periods": 29,
+      "checks": 535,
+      "maxMoneyDifference": 7.003109203651547e-11,
+      "maxRateDifference": 1.659783421814609e-14
+    },
+    {
+      "case": 124,
+      "periods": 91,
+      "checks": 1651,
+      "maxMoneyDifference": 2.764863893389702e-10,
+      "maxRateDifference": 6.52811138479592e-14
+    },
+    {
+      "case": 125,
+      "periods": 67,
+      "checks": 1219,
+      "maxMoneyDifference": 3.346940502524376e-10,
+      "maxRateDifference": 6.078471059822732e-14
+    },
+    {
+      "case": 126,
+      "periods": 71,
+      "checks": 1291,
+      "maxMoneyDifference": 9.094947017729282e-10,
+      "maxRateDifference": 5.96189764223709e-14
+    },
+    {
+      "case": 127,
+      "periods": 10,
+      "checks": 193,
+      "maxMoneyDifference": 5.093170329928398e-11,
+      "maxRateDifference": 2.986499936241671e-14
+    },
+    {
+      "case": 128,
+      "periods": 65,
+      "checks": 1183,
+      "maxMoneyDifference": 1.4260876923799515e-9,
+      "maxRateDifference": 1.9095836023552692e-14
+    },
+    {
+      "case": 129,
+      "periods": 87,
+      "checks": 1579,
+      "maxMoneyDifference": 5.238689482212067e-10,
+      "maxRateDifference": 2.7755575615628914e-16
+    }
+  ],
+  "cells": 134787,
+  "maxMoneyDifference": 3.4691765904426575e-8,
+  "maxRateDifference": 1.0974554598419672e-13,
+  "failures": []
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#172923" />
+    <title>Vía Motor | Encuentra tu próximo auto</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/product.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <header class="header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Vía inicio"
+          >vía<span>.</span><small> MOTOR</small></a
+        >
+        <nav aria-label="Navegación principal">
+          <a href="#catalogo" data-nav="catalogo">Vehículos</a
+          ><a href="#financiamiento" data-nav="financiamiento">Financiamiento</a
+          ><a href="#gestion" id="managementLink" data-nav="gestion" hidden>Gestión</a
+          ><a href="#guardados" data-nav="guardados"
+            >Mis cotizaciones <span id="savedCount"></span
+          ></a>
+        </nav>
+        <a class="nav-action" id="accountLink" href="#cuenta">Iniciar sesión</a>
+      </div>
+    </header>
+    <main id="main"></main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <a class="brand footer-brand" href="#inicio">vía<span>.</span></a>
+          <p>Vehículos y financiamiento en soles y dólares.</p>
+        </div>
+        <div>
+          <a href="#catalogo">Vehículos</a><a href="#financiamiento">Simulador</a
+          ><a href="#ayuda">Centro de ayuda</a><a href="#creditos">Créditos fotográficos</a>
+        </div>
+        <p class="fine">
+          Precios referenciales. Las simulaciones no constituyen una oferta de crédito.
+        </p>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.mjs"></script>
+  </body>
+</html>
